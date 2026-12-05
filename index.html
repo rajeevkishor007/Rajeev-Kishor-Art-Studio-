@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172554">
+<meta name="description" content="Rajeev Kishor Art Studio — Art Gallery, Drawing Studio, Art Learning and Custom Portrait Orders.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Rajeev Kishor Art Studio</title>
+<style>
+:root{--navy:#172554;--blue:#1d4ed8;--gold:#eabf62;--ink:#172033;--muted:#64748b;--paper:#f7f8fc}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--paper);color:var(--ink)}
+header{background:linear-gradient(135deg,#111c42,#263f76);color:white;padding:26px 18px 22px;text-align:center}
+.brand{font-size:clamp(24px,5vw,38px);font-weight:850;letter-spacing:1.5px}.sub{color:#f5d58d;letter-spacing:3px;font-size:13px;margin-top:4px}
+header p{color:#dbeafe;margin:12px auto 0;max-width:620px}
+nav{display:flex;gap:8px;overflow:auto;padding:12px;background:white;position:sticky;top:0;z-index:5;box-shadow:0 2px 10px #0f172a12}
+nav button{border:0;border-radius:20px;padding:10px 14px;background:#eef2ff;color:#1e3a8a;white-space:nowrap;font-weight:650;cursor:pointer}
+nav button.active{background:var(--navy);color:white}
+main{max-width:1050px;margin:auto;padding:20px 15px 60px}
+section{display:none}section.active{display:block}
+h2{margin:4px 0 8px;color:var(--navy)}.intro{color:var(--muted);margin-top:0}
+.hero{background:#fff;border-radius:20px;padding:22px;border:1px solid #e5e7eb;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:white;border:1px solid #e5e7eb;border-radius:16px;overflow:hidden}
+.art-placeholder{height:145px;background:linear-gradient(135deg,#dbeafe,#fef3c7);display:grid;place-items:center;color:#334155;font-size:42px}
+.cardbody{padding:14px}.card h3{margin:0 0 6px}.muted{color:var(--muted);font-size:14px}
+button,.btn{cursor:pointer}.primary{border:0;background:var(--blue);color:white;padding:11px 16px;border-radius:10px;font-weight:700}
+.secondary{border:1px solid #cbd5e1;background:white;color:var(--navy);padding:10px 14px;border-radius:10px;font-weight:650}
+label{display:block;font-weight:650;margin:12px 0 6px}input,select,textarea{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:white}
+textarea{min-height:90px} .row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1}
+canvas{width:100%;height:340px;border:2px dashed #94a3b8;border-radius:12px;background:white;touch-action:none}
+.notice{background:#fffbeb;border:1px solid #f5d58d;border-radius:12px;padding:12px;color:#713f12;font-size:14px}
+footer{text-align:center;color:#64748b;padding:25px}
+.small{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">RAJEEV KISHOR</div>
+  <div class="sub">ART STUDIO</div>
+  <p>Create • Learn • Explore • Order<br>कला की दुनिया में आपका स्वागत है</p>
+</header>
+<nav aria-label="मुख्य मेनू">
+  <button class="active" data-tab="home">होम</button>
+  <button data-tab="gallery">आर्ट गैलरी</button>
+  <button data-tab="draw">ड्रॉइंग स्टूडियो</button>
+  <button data-tab="learn">आर्ट लर्निंग</button>
+  <button data-tab="order">पेंटिंग ऑर्डर</button>
+  <button data-tab="about">मेरे बारे में</button>
+</nav>
+<main>
+<section id="home" class="active">
+ <div class="hero">
+  <h2>Rajeev Kishor Art Studio में आपका स्वागत है</h2>
+  <p class="intro">यह आपका डिजिटल आर्ट प्लेटफॉर्म है। यहाँ आप कलाकृतियाँ देख सकते हैं, अपनी ड्रॉइंग बना सकते हैं, कला सीख सकते हैं और कस्टम पोर्ट्रेट का ऑर्डर भेज सकते हैं।</p>
+  <div class="row">
+   <button class="primary" onclick="showTab('gallery')">मेरी आर्ट देखें</button>
+   <button class="secondary" onclick="showTab('order')">पोर्ट्रेट ऑर्डर करें</button>
+  </div>
+ </div>
+ <div class="grid">
+  <div class="card"><div class="art-placeholder">🖼️</div><div class="cardbody"><h3>Art Gallery</h3><div class="muted">पेंटिंग, पोर्ट्रेट और आपकी पसंदीदा कलाकृतियाँ।</div></div></div>
+  <div class="card"><div class="art-placeholder">✏️</div><div class="cardbody"><h3>Drawing Studio</h3><div class="muted">मोबाइल या कंप्यूटर पर अपनी स्केचिंग करें।</div></div></div>
+  <div class="card"><div class="art-placeholder">🎨</div><div class="cardbody"><h3>Art Learning</h3><div class="muted">ड्रॉइंग और पेंटिंग के पाठ और वीडियो।</div></div></div>
+  <div class="card"><div class="art-placeholder">📦</div><div class="cardbody"><h3>Custom Orders</h3><div class="muted">कस्टमाइज्ड पोर्ट्रेट के लिए ऑर्डर भेजें।</div></div></div>
+ </div>
+</section>
+
+<section id="gallery">
+ <h2>मेरी आर्ट गैलरी</h2><p class="intro">यहाँ अपनी पेंटिंग और पोर्ट्रेट जोड़ें। जो फोटो आप जोड़ेंगे वे इसी ब्राउज़र में सेव रहेंगी।</p>
+ <div class="hero">
+  <label for="artUpload">नई कलाकृति अपलोड करें</label><input id="artUpload" type="file" accept="image/*">
+  <label for="artTitle">कलाकृति का शीर्षक</label><input id="artTitle" placeholder="जैसे: Beautiful Girl Portrait">
+  <button class="primary" style="margin-top:12px" id="addArt">गैलरी में जोड़ें</button>
+ </div>
+ <div class="grid" id="galleryGrid"></div>
+</section>
+
+<section id="draw">
+ <h2>Drawing Studio</h2><p class="intro">नीचे उंगली, माउस या स्टाइलस से ड्रॉइंग बनाइए।</p>
+ <div class="hero">
+  <div class="row">
+   <div><label for="brushColor">ब्रश का रंग</label><input type="color" id="brushColor" value="#172554"></div>
+   <div><label for="brushSize">ब्रश की मोटाई</label><input type="range" id="brushSize" min="1" max="30" value="5"></div>
+  </div>
+  <canvas id="pad" width="1000" height="520"></canvas>
+  <div class="row" style="margin-top:12px">
+   <button class="secondary" id="clearPad">साफ करें</button>
+   <button class="primary" id="savePad">ड्रॉइंग डाउनलोड करें</button>
+  </div>
+ </div>
+</section>
+
+<section id="learn">
+ <h2>Art Learning</h2><p class="intro">यहाँ आप अपने आर्ट ट्यूटोरियल और सीखने की सामग्री जोड़ सकते हैं।</p>
+ <div class="grid">
+  <div class="card"><div class="art-placeholder">✏️</div><div class="cardbody"><h3>बेसिक स्केचिंग</h3><p class="muted">रेखाएँ, आकार, अनुपात और शेडिंग सीखें।</p><p class="small">अपना वीडियो लिंक जोड़ने के लिए नीचे एडिट करें।</p><a href="#" class="videoLink">ट्यूटोरियल लिंक</a></div></div>
+  <div class="card"><div class="art-placeholder">🖍️</div><div class="cardbody"><h3>कलर पेंसिल आर्ट</h3><p class="muted">लेयरिंग, ब्लेंडिंग और रंगों का मेल।</p><a href="#" class="videoLink">ट्यूटोरियल लिंक</a></div></div>
+  <div class="card"><div class="art-placeholder">🖌️</div><div class="cardbody"><h3>पेंटिंग तकनीक</h3><p class="muted">ऐक्रेलिक, ऑयल और वॉटरकलर के अभ्यास।</p><a href="#" class="videoLink">ट्यूटोरियल लिंक</a></div></div>
+ </div>
+ <div class="notice" style="margin-top:16px">अभी ये नमूना पाठ हैं। अपने YouTube वीडियो के लिंक मिलने पर इन्हें वास्तविक ट्यूटोरियल से जोड़ा जा सकता है।</div>
+</section>
+
+<section id="order">
+ <h2>Custom Portrait Order</h2><p class="intro">अपनी पसंद का पोर्ट्रेट बनवाने के लिए विवरण भरें।</p>
+ <div class="hero">
+  <form id="orderForm">
+   <label>आपका नाम</label><input id="customer" required placeholder="अपना नाम लिखें">
+   <label>मोबाइल नंबर</label><input id="phone" required inputmode="tel" placeholder="आपका मोबाइल नंबर">
+   <label>किस प्रकार की आर्ट चाहिए?</label><select id="kind"><option>Customized Portrait</option><option>Wedding Portrait</option><option>Couple Portrait</option><option>Color Pencil Art</option><option>Other Painting</option></select>
+   <label>साइज / अन्य विवरण</label><textarea id="details" placeholder="जैसे A4 साइज, कितने लोगों का पोर्ट्रेट, डिलीवरी शहर आदि"></textarea>
+   <button class="primary" type="submit" style="margin-top:14px">WhatsApp पर ऑर्डर भेजें</button>
+  </form>
+  <p class="small">WhatsApp ऑर्डर सुविधा चालू करने के लिए नीचे दिए गए निर्देशों में अपना WhatsApp नंबर सेट करें।</p>
+ </div>
+</section>
+
+<section id="about">
+ <h2>Artist Rajeev Kishor</h2>
+ <div class="hero">
+  <p>स्वागत है! यह Rajeev Kishor Art Studio का आधिकारिक आर्ट पोर्टफोलियो पेज है। यहाँ मेरी पेंटिंग, पोर्ट्रेट, कला सीखने की सामग्री और कस्टम ऑर्डर की जानकारी उपलब्ध होगी।</p>
+  <label>सोशल मीडिया / संपर्क</label>
+  <p class="muted">यहाँ अपना Facebook, Instagram, YouTube और WhatsApp लिंक जोड़ा जा सकता है।</p>
+ </div>
+</section>
+</main>
+<footer>© <span id="year"></span> Rajeev Kishor Art Studio · Made with creativity</footer>
+<script>
+const tabs=[...document.querySelectorAll('nav button')];
+function showTab(id){document.querySelectorAll('main section').forEach(s=>s.classList.toggle('active',s.id===id));tabs.forEach(b=>b.classList.toggle('active',b.dataset.tab===id));window.scrollTo({top:0,behavior:'smooth'});}
+tabs.forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+document.getElementById('year').textContent=new Date().getFullYear();
+
+// Gallery storage is local to this browser/device.
+let artworks=JSON.parse(localStorage.getItem('rkas_artworks')||'[]');
+function renderGallery(){const grid=document.getElementById('galleryGrid');grid.innerHTML='';artworks.forEach((a,i)=>{const card=document.createElement('div');card.className='card';card.innerHTML=`<img src="${a.src}" alt="" style="width:100%;height:190px;object-fit:cover"><div class="cardbody"><h3></h3><button class="secondary">हटाएँ</button></div>`;card.querySelector('h3').textContent=a.title;card.querySelector('button').onclick=()=>{artworks.splice(i,1);localStorage.setItem('rkas_artworks',JSON.stringify(artworks));renderGallery()};grid.append(card)})}
+renderGallery();
+document.getElementById('addArt').onclick=()=>{const f=document.getElementById('artUpload').files[0];if(!f){alert('पहले फोटो चुनें');return}const title=document.getElementById('artTitle').value.trim()||f.name;const r=new FileReader();r.onload=()=>{artworks.push({title,src:r.result});try{localStorage.setItem('rkas_artworks',JSON.stringify(artworks));renderGallery();document.getElementById('artUpload').value='';document.getElementById('artTitle').value=''}catch(e){alert('स्टोरेज भर गया है। छोटी फोटो अपलोड करें।')}};r.readAsDataURL(f)};
+
+// Drawing canvas: mouse + touch + stylus.
+const canvas=document.getElementById('pad'),ctx=canvas.getContext('2d');ctx.lineCap='round';ctx.lineJoin='round';
+let drawing=false;
+function point(e){const r=canvas.getBoundingClientRect();return{x:(e.clientX-r.left)*canvas.width/r.width,y:(e.clientY-r.top)*canvas.height/r.height}}
+canvas.addEventListener('pointerdown',e=>{drawing=true;canvas.setPointerCapture(e.pointerId);const p=point(e);ctx.beginPath();ctx.moveTo(p.x,p.y)});
+canvas.addEventListener('pointermove',e=>{if(!drawing)return;const p=point(e);ctx.strokeStyle=document.getElementById('brushColor').value;ctx.lineWidth=Number(document.getElementById('brushSize').value);ctx.lineTo(p.x,p.y);ctx.stroke()});
+['pointerup','pointercancel','pointerleave'].forEach(ev=>canvas.addEventListener(ev,()=>drawing=false));
+document.getElementById('clearPad').onclick=()=>ctx.clearRect(0,0,canvas.width,canvas.height);
+document.getElementById('savePad').onclick=()=>{const a=document.createElement('a');a.download='Rajeev-Kishor-Drawing.png';a.href=canvas.toDataURL('image/png');a.click()};
+
+// Replace this sample number with the artist's WhatsApp number, including country code, digits only.
+const WHATSAPP_NUMBER='919839942275';
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();if(WHATSAPP_NUMBER.includes('X')){alert('पहले index.html में अपना WhatsApp नंबर सेट करें।');return}const msg=`Art Order%0AName: ${encodeURIComponent(customer.value)}%0APhone: ${encodeURIComponent(phone.value)}%0AArt: ${encodeURIComponent(kind.value)}%0ADetails: ${encodeURIComponent(details.value)}`;window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`,'_blank')});
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>

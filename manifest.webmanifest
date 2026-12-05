@@ -1,0 +1,9 @@
+{
+  "name": "Rajeev Kishor Art Studio",
+  "short_name": "RK Art Studio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fc",
+  "theme_color": "#172554",
+  "description": "Art Gallery, Drawing Studio, Art Learning and Custom Portrait Orders"
+}
